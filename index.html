@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#f5e7e7">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="Maison Cerise">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'unsafe-inline'; style-src 'unsafe-inline'; img-src 'self' data:; font-src data:; frame-src 'self' about:; worker-src 'self'; manifest-src 'self'; form-action 'none'; base-uri 'none'">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="apple-touch-icon" href="icon-180.png">
+  <link rel="icon" href="icon-192.png">
+  <title>Maison Cerise</title>
+  <style>
+    html { height: 100%; background: #f5e7e7; }
+    body { box-sizing: border-box; height: 100%; height: 100dvh; margin: 0; padding: env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left); }
+    iframe { display: block; width: 100%; height: 100%; border: 0; background: #f5e7e7; }
+    [hidden] { display: none; }
+    #startup { position: absolute; inset: 0; display: grid; align-content: center; justify-items: center; padding: 2rem; color: #632034; font: 1rem system-ui, sans-serif; text-align: center; }
+    #startup[hidden] { display: none; }
+  </style>
+  <script defer src="mc-content.js"></script>
+  <script defer src="mc-storage.js"></script>
+  <script defer src="mc-app.js"></script>
+</head>
+<body>
+  <p id="startup" role="status">正在开启 Maison Cerise…</p>
+  <iframe id="mc" title="Maison Cerise" hidden></iframe>
+</body>
+</html>
